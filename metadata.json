@@ -1,0 +1,10 @@
+{
+  "name": "Conogram",
+  "description": "Connect. Communicate. Conogram — Real-time private and group messaging with voice notes, media sharing, and View Once privacy.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

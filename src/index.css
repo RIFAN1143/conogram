@@ -1,0 +1,117 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-main: #111b21;
+    --bg-sidebar: #202c33;
+    --bg-chat: #0b141a;
+    --bg-elevated: #2a3942;
+    --accent-green: #00a884;
+    --bubble-out: #005c4b;
+    --text-primary: #e9edef;
+    --text-secondary: #8696a0;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #111b21;
+    color: #e9edef;
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Plus Jakarta Sans', 'DM Sans', sans-serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom subtle dark scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(134, 150, 160, 0.28);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(134, 150, 160, 0.45);
+}
+
+/* Subtle Conogram dark chat background patterns */
+.chat-wallpaper,
+.chat-wallpaper-doodle-dots {
+  background-color: #0b141a;
+  background-image:
+    radial-gradient(rgba(233, 237, 239, 0.042) 1px, transparent 1px),
+    radial-gradient(rgba(0, 168, 132, 0.038) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.chat-wallpaper-constellation {
+  background-color: #0b141a;
+  background-image:
+    linear-gradient(to right, rgba(233, 237, 239, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(233, 237, 239, 0.03) 1px, transparent 1px),
+    radial-gradient(rgba(0, 168, 132, 0.09) 1.2px, transparent 1.2px);
+  background-size: 32px 32px;
+  background-position: 0 0, 0 0, -0.5px -0.5px;
+}
+
+.chat-wallpaper-diagonal-weave {
+  background-color: #0b141a;
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      rgba(233, 237, 239, 0.025) 0px,
+      rgba(233, 237, 239, 0.025) 1px,
+      transparent 1px,
+      transparent 14px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(0, 168, 132, 0.024) 0px,
+      rgba(0, 168, 132, 0.024) 1px,
+      transparent 1px,
+      transparent 14px
+    );
+}
+
+.chat-wallpaper-geometric-hex {
+  background-color: #0b141a;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='98' viewBox='0 0 56 98'%3E%3Cg fill='none' stroke='%23E9EDEF' stroke-opacity='0.042' stroke-width='1'%3E%3Cpath d='M28 0 L56 16.33 L56 49 L28 65.33 L0 49 L0 16.33 Z'/%3E%3Cpath d='M28 32.67 L56 49 L56 81.67 L28 98 L0 81.67 L0 49 Z'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 48px 84px;
+}
+
+.chat-wallpaper-emerald-glow {
+  background-color: #0b141a;
+  background-image:
+    radial-gradient(ellipse 75% 55% at 15% 18%, rgba(0, 168, 132, 0.085), transparent 70%),
+    radial-gradient(ellipse 65% 55% at 85% 82%, rgba(0, 92, 75, 0.1), transparent 70%),
+    radial-gradient(rgba(233, 237, 239, 0.022) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 24px 24px;
+}
+
+.chat-wallpaper-solid-obsidian {
+  background-color: #0b141a;
+  background-image: none;
+}
+
